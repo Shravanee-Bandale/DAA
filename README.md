@@ -1,2 +1,2 @@
 # DAA
-Data Structure and advance algorithms 
+Design and Analysis of Algorithms 
